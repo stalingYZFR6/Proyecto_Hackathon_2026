@@ -1,0 +1,195 @@
+@import './theme.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-primary-dark);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+.app-main {
+  flex: 1;
+  padding: 2rem 0 3rem;
+}
+
+.page-title {
+  font-weight: 700;
+  color: var(--color-secondary-dark);
+  margin-bottom: 1.5rem;
+}
+
+.card-eco {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  background: var(--color-surface);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-eco:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-eco-primary {
+  background-color: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.btn-eco-primary:hover,
+.btn-eco-primary:focus {
+  background-color: var(--color-primary-dark) !important;
+  border-color: var(--color-primary-dark) !important;
+}
+
+.btn-eco-secondary {
+  background-color: var(--color-secondary) !important;
+  border-color: var(--color-secondary) !important;
+  color: #fff !important;
+}
+
+.btn-eco-accent {
+  background-color: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+  color: var(--color-text) !important;
+}
+
+.badge-eco {
+  background-color: var(--color-accent) !important;
+  color: var(--color-text) !important;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--color-text-muted);
+}
+
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 220px);
+  padding: 1rem 0;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.auth-card-inner:hover {
+  transform: none;
+}
+
+.eco-navbar {
+  background-color: var(--color-surface) !important;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.eco-brand-eco {
+  color: var(--color-primary);
+}
+
+.eco-brand-trueque {
+  color: var(--color-secondary);
+}
+
+.eco-nav-active {
+  color: var(--color-primary-dark) !important;
+}
+
+.eco-btn-outline {
+  border-color: var(--color-primary) !important;
+  color: var(--color-primary-dark) !important;
+}
+
+.eco-btn-outline:hover {
+  background-color: var(--color-primary) !important;
+  color: #fff !important;
+}
+
+.eco-user-dropdown .dropdown-toggle {
+  color: var(--color-secondary-dark);
+  font-weight: 500;
+}
+
+@media (max-width: 991.98px) {
+  .eco-navbar .navbar-collapse {
+    background: var(--color-surface);
+    border-radius: var(--radius-md);
+    padding: 0.75rem;
+    margin-top: 0.5rem;
+    border: 1px solid var(--color-border);
+  }
+}
+
+.product-image {
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+.chat-messages {
+  height: 400px;
+  overflow-y: auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+}
+
+.message-bubble {
+  max-width: 75%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 0.75rem;
+}
+
+.message-bubble.sent {
+  background: var(--color-primary);
+  color: #fff;
+  margin-left: auto;
+}
+
+.message-bubble.received {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
